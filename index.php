@@ -207,8 +207,9 @@
 
   <!-- 4) Video -->
   <section class="py-16 px-6 flex items-center justify-center">
-    <video class="w-full w-full sm:w-8/12" poster="images/video-poster.jpg" controls>
-      <source src="https://indigo.estudiofbdi.com/videos/indigo-promo.mp4" type="video/mp4">
+    <video class="w-full sm:w-8/12" poster="images/video-poster.jpg" controls preload="metadata">
+      <source src="videos/indigo-promo-720p.mp4" type="video/mp4" media="(max-width: 1024px)">
+      <source src="videos/indigo-promo-1080p.mp4" type="video/mp4">
     </video>
   </section>
 
